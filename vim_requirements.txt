@@ -1,0 +1,8 @@
+timm
+torch 
+torchvision
+mamba_ssm 
+mlflow 
+causal_conv1d
+Pillow
+numpy
