@@ -1,14 +1,14 @@
-# 🚀 Setup Guide for Facial Emotion Classification with Vision Mamba
+# Setup Guide for Facial Emotion Classification with Vision Mamba
 
 This guide will help you set up and run the facial emotion classification project successfully.
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Python**: 3.8 or higher
 - **CUDA**: Compatible GPU with CUDA support (recommended)
 - **Memory**: At least 8GB RAM (16GB+ recommended for larger models)
 
-## 🔧 Installation Steps
+## Installation Steps
 
 ### 1. Clone and Navigate to Project
 ```bash
@@ -41,7 +41,7 @@ pip install transformers
 pip install scipy
 ```
 
-## 📁 Dataset Preparation
+## Dataset Preparation
 
 ### 1. Verify Dataset Structure
 Your dataset should be organized as follows:
@@ -71,7 +71,7 @@ Downloads/Data/Data/
 python test_dataset.py
 ```
 
-## 🧪 Quick Test
+## Quick Test
 
 ### 1. Test Dataset Structure
 ```bash
@@ -88,7 +88,7 @@ python -c "import models_multimodal; print('✅ Models imported successfully')"
 python test_dataset.py
 ```
 
-## 🚀 Training
+## Training
 
 ### 1. RGB Only Training
 ```bash
@@ -140,7 +140,7 @@ python train_facial_emotion.py \
     --output_dir ./outputs/combined_late
 ```
 
-## ⚠️ Common Issues and Solutions
+## Common Issues and Solutions
 
 ### 1. Import Errors
 
@@ -206,7 +206,7 @@ pip install causal-conv1d
 - Increase batch size if memory allows
 - Reduce image resolution if needed
 
-## 📊 Monitoring Training
+## Monitoring Training
 
 ### 1. Check Training Progress
 ```bash
@@ -224,7 +224,7 @@ mlflow ui
 ```
 Then open http://localhost:5000 in your browser.
 
-## 🔍 Evaluation
+## Evaluation
 
 ### Evaluate Trained Model
 ```bash
@@ -236,7 +236,7 @@ python train_facial_emotion.py \
     --eval
 ```
 
-## 💡 Tips for Success
+## Tips for Success
 
 1. **Start Small**: Begin with RGB-only model and small batch size
 2. **Monitor Memory**: Use `nvidia-smi` to monitor GPU memory usage
@@ -244,7 +244,7 @@ python train_facial_emotion.py \
 4. **Compare Models**: Train all modalities to compare performance
 5. **Adjust Hyperparameters**: Learning rate and batch size are crucial
 
-## 📞 Support
+## Support
 
 If you encounter issues:
 1. Check this guide first
@@ -252,7 +252,7 @@ If you encounter issues:
 3. Test with smaller datasets/models first
 4. Check GPU/CPU compatibility
 
-## 🎯 Expected Performance
+## Expected Performance
 
 Typical training times (approximate):
 - **RGB Only**: ~2-3 hours (100 epochs, tiny model, GPU)
@@ -265,5 +265,3 @@ Performance may vary based on:
 - Dataset size
 - Model size (tiny vs small)
 - Batch size
-
-Good luck with your facial emotion classification research! 🚀
